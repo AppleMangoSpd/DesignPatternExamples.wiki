@@ -1,1 +1,2 @@
-Welcome to the DesignPatternExamples wiki!
+디자인패턴에 대한 위키
+각 패턴들을 어떤상황에서 써야하는지, 그리고 장단점을 적어둘 예정
